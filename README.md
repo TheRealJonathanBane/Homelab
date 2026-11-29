@@ -32,3 +32,7 @@ This project documents my home network infrastructure built to develop hands-on 
 
 * All of the configuration files and diagrams that are shared have been reviewed and sanitized. No sensitive information, credentials and public information have been removed or replaced.
 
+### Video Demo
+
+* Video of how my Homelab works: https://youtube.com/shorts/RKLJPA-SdLA
+
