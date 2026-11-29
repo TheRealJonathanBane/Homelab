@@ -1,4 +1,4 @@
-#This is how to configure Wireguard
+# This is how to configure Wireguard
 
 1. Install the Wireguard Add-On
 2. Create an Instance (Example: Name: Bane, Listen Port: 51820, Tunnel Address: 10.11.11.1/24)
