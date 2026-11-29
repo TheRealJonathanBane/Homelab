@@ -1,0 +1,17 @@
+VLAN Designs
+
+VLAN 10: PC (G10/1-16)
+VLAN 20: Server (G1/0/29)
+VLAN 30: AP (G1/0/46)
+VLAN 67: MANAGEMENT_VLAN
+VLAN 69: NATIVE_VLAN
+VLAN 200: TRANSIT VLAN
+
+SVIs/Deafult Gateways:
+VLAN 10: 192.168.10.1/28
+VLAN 20: 192.168.20.1/28
+VLAN 30: 192.168.30.1/28
+VLAN 67: 192.168.40.1/28
+VLAN 200: 182.168.6.2/30
+
+Each of the three VLANs go in increments of 10 to make it an approriate design.
